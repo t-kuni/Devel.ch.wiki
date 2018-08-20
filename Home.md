@@ -9,3 +9,11 @@ end
 ```
 
 管理者権限で`vagrant up`する
+
+Homestead構築
+composer install
+npm install
+（yarnでも可）
+npm run build
+artisan generate:キー作るやる
+cp .env.example .env
